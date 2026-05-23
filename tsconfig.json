@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "jsxImportSource": "rat",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["bun-types"],
+    "outDir": ".rat-js",
+    "declaration": false,
+    "paths": {
+      "rat": ["./packages/rat/src/index.ts"],
+      "rat/*": ["./packages/rat/src/*"]
+    }
+  }
+}
